@@ -1,8 +1,24 @@
-# WizeStream Plugins
+# WizeStream Uncensored Plugins
 
-The plugin catalog for [WizeStream](https://github.com/wizdom13/WizeStream), with
-community-contributed entries for additional streaming services. The catalog is
-published as [`index.json`](index.json); plugin packages are hosted by their authors.
+An optional community plugin catalog for
+[WizeStream](https://github.com/wizdom13/WizeStream), including **NSFW plugins for
+adult video services** such as PornHub and XVideos. This catalog is intended for
+adults. It is published as [`index.json`](index.json); plugin packages and source
+code are hosted by their authors.
+
+## Purpose and scope
+
+This repository provides a separate catalog for a broader range of streaming
+services. **Some plugins listed here, including adult-service plugins, will not
+be included in [WizeStream-Plugins](https://github.com/wizdom13/WizeStream-Plugins).**
+The catalogs can also share entries, such as Twitch and Dailymotion; each maintains
+its own list of signed package versions.
+
+Users choose whether to add this catalog and which plugins to install. The
+plugins are optional and are not bundled with the WizeStream application. Adding
+the catalog makes its entries available for review; it does not install them.
+Adult-service entries are marked with `nsfw: true` so users can choose whether
+to show them in WizeStream's **Available** list.
 
 > Plugins execute inside WizeStream with the app's permissions. Catalog inclusion
 > is not a security audit. Install packages only from publishers you trust.
@@ -15,26 +31,37 @@ Android or host version. The app's built-in services remain available on Android
 
 1. Open **Settings → Plugins** and enable **Allow plugins** after reading the
    explanation.
-2. In builds containing the WizeStream catalog change, **WizeStream Plugins** is
-   included automatically in **Repositories**. No additional repository is needed.
-   On an earlier plugin-enabled build, use **Add repository** with the raw JSON URL:
+2. Choose **Add repository** and enter this catalog's raw JSON URL:
 
    ```text
-   https://raw.githubusercontent.com/wizdom13/WizeStream-Plugins/main/index.json
+   https://raw.githubusercontent.com/wizdom13/WizeStream-Uncensored-Plugins/main/index.json
    ```
 
-3. Use **Refresh repositories** if needed, select a compatible plugin under
-   **Available**, and confirm its installation.
-4. Restart WizeStream when prompted to load the new service.
+3. Use **Refresh repositories** if needed to load the catalog.
+4. Enable **Show NSFW plugins** to display PornHub and XVideos. This setting is
+   off by default. Select a compatible plugin under **Available** and confirm
+   its installation.
+5. Restart WizeStream when prompted to load the new service.
 
-Use the raw URL above, not GitHub's `blob/main/index.json` page, which returns HTML.
-A Windows checkout path is useful for editing this catalog but cannot be used as
-an Android repository URL.
+This catalog must be added explicitly, even if **WizeStream Plugins** is already
+listed. Use the raw JSON URL above when adding a repository.
+**Show NSFW plugins** controls the available catalog list; turning it off does
+not disable an already installed plugin. Manage installed services under
+**Installed**.
+
+To play age-restricted videos, enable **Settings → Content → Show age restricted
+content**. This is a separate playback setting from **Show NSFW plugins**.
 
 Installed plugins can be updated, configured or uninstalled from **Installed**.
 Package changes take effect after restarting the app. WizeStream verifies each
 package's hash and signature and pins its publisher key on first installation;
 updates must retain that key and increase `versionCode`.
+
+This is a catalog of specific published versions. A new release in a plugin's
+source repository does not automatically update this `index.json`: its entry must
+be updated with the new signed package metadata. Once that change is published,
+refresh the repositories in WizeStream to find the new version and confirm the
+update under **Installed**.
 
 Services already bundled with WizeStream do not need plugins. External packages
 cannot replace a built-in provider. For compatibility and profile behavior, see
@@ -42,15 +69,19 @@ the [WizeStream plugin guide](https://github.com/wizdom13/WizeStream/blob/pipe/d
 
 ## Available services
 
-| Plugin | Description | Author | Source |
-| --- | --- | --- | --- |
-| Twitch | Access Twitch through an external service plugin. | Jonas Mohr | [TwitchPipePipePlugin](https://github.com/MohrJonas/TwitchPipePipePlugin) |
-| Dailymotion | Public videos, live streams, search, channels and playlists through native WizeStream API 2.0. | WizeStream contributors | [Dailymotion-WizeStream-Plugin](https://github.com/wizdom13/Dailymotion-WizeStream-Plugin) |
+| Plugin | Description | NSFW | Author | Source |
+| --- | --- | --- | --- | --- |
+| Twitch | Access Twitch through an external service plugin. | No | Jonas Mohr | [TwitchPipePipePlugin](https://github.com/MohrJonas/TwitchPipePipePlugin) |
+| Dailymotion | Public videos, live streams, search, channels and playlists through native WizeStream API 2.0. | No | WizeStream contributors | [Dailymotion-WizeStream-Plugin](https://github.com/wizdom13/Dailymotion-WizeStream-Plugin) |
+| PornHub | Public adult videos, search, channel navigation and supported downloads through native WizeStream API 2.0. | Yes | WizeStream | [PornHub-WizeStream-Plugin](https://github.com/wizdom13/PornHub-WizeStream-Plugin) |
+| XVideos | Public adult videos, search, channel navigation, related items and supported downloads through native WizeStream API 2.0. | Yes | WizeStream | [XVideos-WizeStream-Plugin](https://github.com/wizdom13/XVideos-WizeStream-Plugin) |
 
 [`index.json`](index.json) is the authoritative list of package versions, download
 URLs and signatures. The app checks package compatibility before installation.
 
-Dailymotion requires **WizeStream 1.52.0 or newer** and **Android 7 / API 24 or newer**.
+The native plugins require **Android 7 / API 24 or newer**. Their minimum
+WizeStream versions are **1.52.0** for Dailymotion, **1.52.2** for PornHub and
+**1.54.0** for XVideos. Keep WizeStream up to date for host compatibility fixes.
 
 ## Contribute or update a plugin
 
@@ -68,6 +99,7 @@ Copy package identity, versions, compatibility requirements, hash, signature and
 public key from the publisher's generated catalog. Metadata must match the signed
 package's `plugin.json`. Use an absolute HTTPS package URL when copying an entry
 from another catalog; a relative URL would resolve against this repository.
+Preserve `nsfw: true` for adult-service plugins when adding or updating entries.
 
 ### Supported contracts
 
@@ -90,7 +122,7 @@ placeholders and must be replaced with those generated for the published package
 ```json
 {
   "formatVersion": 1,
-  "name": "WizeStream Plugins",
+  "name": "WizeStream Uncensored Plugins",
   "plugins": [
     {
       "pluginId": "org.example.myservice",
@@ -111,7 +143,8 @@ placeholders and must be replaced with those generated for the published package
 }
 ```
 
-`description` and `nsfw` are optional. `sha256` covers the exact published archive;
+`description` and `nsfw` are optional in the format; adult-service entries in this
+catalog must set `nsfw: true`. `sha256` covers the exact published archive;
 the signature is over the raw **32 digest bytes**, not their hexadecimal text.
 The public key in the catalog is the raw key, not a PEM or X.509 document. The
 native template generates these values in the host's required format.
@@ -126,7 +159,7 @@ native template generates these values in the host's required format.
 - Entries may be removed if a plugin is abandoned, broken or harmful.
 
 Report service-specific problems to the plugin author. Report a broken catalog
-entry through this repository's [issues](https://github.com/wizdom13/WizeStream-Plugins/issues).
+entry through this repository's [issues](https://github.com/wizdom13/WizeStream-Uncensored-Plugins/issues).
 
 ## License
 

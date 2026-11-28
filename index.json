@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "name": "WizeStream Plugins",
+  "name": "WizeStream Uncensored Plugins",
   "plugins": [
     {
       "pluginId": "mohr.jonas.twitch",
@@ -33,6 +33,42 @@
       "signature": "uNbRQRIBXmWJrOklaRuJj1Qcci3Vu3dRUaE/KPUcn2yRnlxWreBV3O0MYPMdbY1/NKpDYZOXeU7P4planIhfCw==",
       "publicKey": "rAD5S40Ep8ib4+AMVxwlR+uxjRzP8FqncRZOt1oftDc=",
       "nsfw": false
+    },
+    {
+      "pluginId": "org.wizestream.plugin.pornhub",
+      "name": "PornHub",
+      "versionCode": 7,
+      "versionName": "1.0.6",
+      "host": "wizestream",
+      "apiVersion": "2.0",
+      "author": "WizeStream",
+      "description": "Native WizeStream service for public PornHub videos. Adults only.",
+      "minHostVersionCode": 1052002,
+      "minAndroidSdk": 24,
+      "requiredCapabilities": [],
+      "package": "https://github.com/wizdom13/PornHub-WizeStream-Plugin/releases/download/repo/pornhub-wizestream-7.ppp",
+      "sha256": "1728413ae4025739ee400f83ecfcb6d4a25555f6ef3eb3cc4115aa147c7ae36c",
+      "signature": "c65fXxEDLYNpQbbAODsh8z7vBoAq45H7WvmwALx7ghsh3MFlgwYaBFE5eysdxNdIubsWliqgVKmFztfZUx1EBw==",
+      "publicKey": "5y7De9xj9hpiU/+XFqJm70eBoUPAZRaSoyvj8QBxxFY=",
+      "nsfw": true
+    },
+    {
+      "pluginId": "org.wizestream.plugin.xvideos",
+      "name": "XVideos",
+      "versionCode": 3,
+      "versionName": "1.0.2",
+      "host": "wizestream",
+      "apiVersion": "2.0",
+      "author": "WizeStream",
+      "description": "Native WizeStream service for public XVideos videos. Adults only.",
+      "minHostVersionCode": 1054000,
+      "minAndroidSdk": 24,
+      "requiredCapabilities": [],
+      "package": "https://github.com/wizdom13/XVideos-WizeStream-Plugin/releases/download/repo/xvideos-wizestream-3.ppp",
+      "sha256": "307b6d2d347511e06a2e8dc7d25df4e6976a276b5a0866655c0430156c64c250",
+      "signature": "yAqpm4QP31E0nOcOEukkaX1+7V6zADS8YYpI+OTF4UTXV8phXkT/lGmCRg6WfJW2l1Owt4vvZdE0c1N+1gTvBw==",
+      "publicKey": "4Ia1X8lg7g00mY5dSolww/w/m2nauPM3MtX1I1r0SO8=",
+      "nsfw": true
     }
   ]
 }
