@@ -35,6 +35,24 @@
       "nsfw": false
     },
     {
+      "pluginId": "org.wizestream.plugin.internetarchive",
+      "name": "Internet Archive",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "host": "wizestream",
+      "apiVersion": "2.0",
+      "author": "WizeStream contributors",
+      "description": "Search and play public Internet Archive audio and video items with individual track selection.",
+      "minHostVersionCode": 1052002,
+      "minAndroidSdk": 24,
+      "requiredCapabilities": [],
+      "package": "https://github.com/wizdom13/InternetArchive-WizeStream-Plugin/releases/download/repo/internetarchive-wizestream-2.ppp",
+      "sha256": "3a3d277f5fc810a2a57c00c17fb1a781fc3a32a7f84f8c16f49606ffe475f0ca",
+      "signature": "BhrxysNnWeo0Ou4+ERpvj84cT6yqYxjTGR0XorO192B3645XO5NViU4dYzpx+cUvl+dEIb6HkBNLKb6ATV5zDg==",
+      "publicKey": "7RiNDCMlGPXS9NnFT5adg43FAQdu441RcTMMKTarADY=",
+      "nsfw": false
+    },
+    {
       "pluginId": "org.wizestream.plugin.pornhub",
       "name": "PornHub",
       "versionCode": 7,

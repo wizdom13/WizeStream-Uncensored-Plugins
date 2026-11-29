@@ -73,6 +73,7 @@ the [WizeStream plugin guide](https://github.com/wizdom13/WizeStream/blob/pipe/d
 | --- | --- | --- | --- | --- |
 | Twitch | Access Twitch through an external service plugin. | No | Jonas Mohr | [TwitchPipePipePlugin](https://github.com/MohrJonas/TwitchPipePipePlugin) |
 | Dailymotion | Public videos, live streams, search, channels and playlists through native WizeStream API 2.0. | No | WizeStream contributors | [Dailymotion-WizeStream-Plugin](https://github.com/wizdom13/Dailymotion-WizeStream-Plugin) |
+| Internet Archive | Search and play public audio and video items with individual track selection through native WizeStream API 2.0. | No | WizeStream contributors | [InternetArchive-WizeStream-Plugin](https://github.com/wizdom13/InternetArchive-WizeStream-Plugin) |
 | PornHub | Public adult videos, search, channel navigation and supported downloads through native WizeStream API 2.0. | Yes | WizeStream | [PornHub-WizeStream-Plugin](https://github.com/wizdom13/PornHub-WizeStream-Plugin) |
 | XVideos | Public adult videos, search, channel navigation, related items and supported downloads through native WizeStream API 2.0. | Yes | WizeStream | [XVideos-WizeStream-Plugin](https://github.com/wizdom13/XVideos-WizeStream-Plugin) |
 
@@ -80,8 +81,9 @@ the [WizeStream plugin guide](https://github.com/wizdom13/WizeStream/blob/pipe/d
 URLs and signatures. The app checks package compatibility before installation.
 
 The native plugins require **Android 7 / API 24 or newer**. Their minimum
-WizeStream versions are **1.52.0** for Dailymotion, **1.52.2** for PornHub and
-**1.54.0** for XVideos. Keep WizeStream up to date for host compatibility fixes.
+WizeStream versions are **1.52.0** for Dailymotion, **1.52.2** for Internet Archive
+and PornHub, and **1.54.0** for XVideos. Keep WizeStream up to date for host
+compatibility fixes.
 
 ## Contribute or update a plugin
 
