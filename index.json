@@ -19,8 +19,8 @@
     {
       "pluginId": "org.wizestream.plugin.dailymotion",
       "name": "Dailymotion",
-      "versionCode": 4,
-      "versionName": "1.1.0",
+      "versionCode": 5,
+      "versionName": "1.2.0",
       "host": "wizestream",
       "apiVersion": "2.0",
       "author": "WizeStream contributors",
@@ -30,10 +30,32 @@
       "requiredCapabilities": [
         "kiosk-filters"
       ],
-      "package": "https://github.com/wizdom13/Dailymotion-WizeStream-Plugin/releases/download/repo/dailymotion-wizestream-plugin-4.ppp",
-      "sha256": "6f581c7e634dd1fedaab117a92a19ecbda3120ac2721113dd29c07be04b74201",
-      "signature": "wdwv3jPhs3CK3XXVC+AvvtfFPJzot4ZqxQ53xg5qXf3bYnngkWWPeHEoIq9pesiqN6HijMacsLxe0ejebo+NCQ==",
+      "package": "https://github.com/wizdom13/Dailymotion-WizeStream-Plugin/releases/download/repo/dailymotion-wizestream-plugin-5.ppp",
+      "sha256": "b20aa5995dddca5ae915c735e77cdda739c798b8c626d8cf8821f1eb87765fbe",
+      "signature": "BNS5XvJh+jGjeXQiyfq3Zk3VbSyJyoQ8/HQciERx+hJC9tvbe71tVS0prD1P/5cx59LZP4H0k+MhsP0KjiXzBQ==",
       "publicKey": "rAD5S40Ep8ib4+AMVxwlR+uxjRzP8FqncRZOt1oftDc=",
+      "nsfw": false
+    },
+    {
+      "pluginId": "org.wizestream.plugin.internetarchive",
+      "name": "Internet Archive",
+      "versionCode": 5,
+      "versionName": "1.3.0",
+      "host": "wizestream",
+      "apiVersion": "2.0",
+      "author": "WizeStream contributors",
+      "description": "Discover, search and play public Internet Archive audio and video items with individual track selection.",
+      "minHostVersionCode": 1063000,
+      "minAndroidSdk": 24,
+      "requiredCapabilities": [
+        "mixed-item-kiosks",
+        "kiosk-filters",
+        "tag-catalog"
+      ],
+      "package": "https://github.com/wizdom13/InternetArchive-WizeStream-Plugin/releases/download/repo/internetarchive-wizestream-5.ppp",
+      "sha256": "c04b7a74003adb888af7ae355b95588a95f929c41e249bc91195e83bf30c4356",
+      "signature": "0XCCKCKzGSvvDhN61nBZpNW5f2oZQeppUBCDdpROw+uVatYoywC+2a4FPxKWz/iR996Rb7b/9JWpwAqjJGEnDg==",
+      "publicKey": "7RiNDCMlGPXS9NnFT5adg43FAQdu441RcTMMKTarADY=",
       "nsfw": false
     },
     {
@@ -60,6 +82,27 @@
     {
       "pluginId": "org.wizestream.plugin.pornhub",
       "name": "PornHub",
+      "versionCode": 10,
+      "versionName": "1.2.0",
+      "host": "wizestream",
+      "apiVersion": "2.0",
+      "author": "WizeStream",
+      "description": "Native WizeStream service for public PornHub videos. Adults only.",
+      "minHostVersionCode": 1063000,
+      "minAndroidSdk": 24,
+      "requiredCapabilities": [
+        "kiosk-filters",
+        "tag-catalog"
+      ],
+      "package": "https://github.com/wizdom13/PornHub-WizeStream-Plugin/releases/download/repo/pornhub-wizestream-10.ppp",
+      "sha256": "88d3b020cc850e691dea6f57448bf9e86b7dd4e62e656473407ee91be287e7ea",
+      "signature": "8frympAAibfVyd23Xa2UuZ1SvuYJevdJHst3cH0Tp56JE58k37NKH3PyS2ns75b2AwGfcfyXvGWiLRFIpIJsDQ==",
+      "publicKey": "5y7De9xj9hpiU/+XFqJm70eBoUPAZRaSoyvj8QBxxFY=",
+      "nsfw": true
+    },
+    {
+      "pluginId": "org.wizestream.plugin.pornhub",
+      "name": "PornHub",
       "versionCode": 9,
       "versionName": "1.1.0",
       "host": "wizestream",
@@ -80,8 +123,8 @@
     {
       "pluginId": "org.wizestream.plugin.xvideos",
       "name": "XVideos",
-      "versionCode": 5,
-      "versionName": "1.1.0",
+      "versionCode": 6,
+      "versionName": "1.2.0",
       "host": "wizestream",
       "apiVersion": "2.0",
       "author": "WizeStream",
@@ -91,9 +134,9 @@
       "requiredCapabilities": [
         "kiosk-filters"
       ],
-      "package": "https://github.com/wizdom13/XVideos-WizeStream-Plugin/releases/download/repo/xvideos-wizestream-5.ppp",
-      "sha256": "e960f24bd289a3be77700647b30818e53ba7b52d266b9a6fbda017ddb888e525",
-      "signature": "SutdGQCzGksfaJuZbgUmLwOlbfmnfBXpETrrWhtaumHIUNVlbSMofv3OltbbcwuFWrjBCiMtpzZFU/nLTLZDDA==",
+      "package": "https://github.com/wizdom13/XVideos-WizeStream-Plugin/releases/download/repo/xvideos-wizestream-6.ppp",
+      "sha256": "d9c849edc5ae0f72a25ffa3b190741e15920e0830ec206d7704a211db90b1949",
+      "signature": "IAo2XjeaQGXb7C7L2pn1oU4eATFNPfMyAzu5PH2Dw5b/uDpJ5e1hljjd+SdqVmqcj/45rI8G55FudbNY3FmvCA==",
       "publicKey": "4Ia1X8lg7g00mY5dSolww/w/m2nauPM3MtX1I1r0SO8=",
       "nsfw": true
     }

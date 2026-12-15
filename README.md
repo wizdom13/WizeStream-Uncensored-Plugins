@@ -80,10 +80,12 @@ the [WizeStream plugin guide](https://github.com/wizdom13/WizeStream/blob/pipe/d
 [`index.json`](index.json) is the authoritative list of package versions, download
 URLs and signatures. The app checks package compatibility before installation.
 
-The native plugins require **Android 7 / API 24 or newer**. Their minimum
-WizeStream versions are **1.52.0** for Dailymotion, **1.52.2** for Internet Archive
-and PornHub, and **1.54.0** for XVideos. Keep WizeStream up to date for host
-compatibility fixes.
+The native plugins require **Android 7 / API 24 or newer** and a WizeStream host
+with version code at least `1063000` (1.63.0) and the entry's required capabilities.
+Internet Archive 1.3.0 and PornHub 1.2.0 require `tag-catalog`; the signed Internet
+Archive 1.2.0 and PornHub 1.1.0 entries remain available for compatible hosts without
+that capability. WizeStream selects the highest compatible version for the same
+plugin identity and publisher key.
 
 ## Contribute or update a plugin
 
